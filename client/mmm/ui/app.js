@@ -348,7 +348,7 @@ views.screen = async () => {
   main.replaceChildren(
     h("div", { class: "row spread" }, h("h1", {}, "Screen"), h("div", { class: "row" }, status, button)),
     card(null,
-      h("p", { class: "muted" }, `scrcpy through the Mac's adb server${info.serial ? ` (${info.serial})` : ""}. Click the screen, then type: arrows = D-pad, Enter = OK, Esc = Back, F1/F2 = soft keys, F3/F4 = call/end.`),
+      h("p", { class: "muted" }, `scrcpy through the Mac's adb server${info.serial ? ` (${info.serial})` : ""}. Click the screen, then type as in a scrcpy window: Option+H/B/S/P = Home/Back/Recents/Power, Option+↑/↓ = volume, right click = Back. Flip extras: F1/F2 = soft keys, F3/F4 = call/end.`),
       canvas));
 };
 
